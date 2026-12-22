@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тест деплоя — Kiritj</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      font-family: system-ui, sans-serif;
+      background: #111827;
+      color: #f9fafb;
+    }
+    .box {
+      padding: 24px;
+      border-radius: 14px;
+      background: #1f2937;
+      width: min(90vw, 380px);
+    }
+    button {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border: 0;
+      border-radius: 8px;
+      background: #22c55e;
+      color: #052e16;
+      font-weight: 700;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1 id="ver">Версия 1</h1>
+    <p id="ping">Нажми кнопку для проверки JS</p>
+    <button type="button" onclick="ping()">Клик</button>
+  </div>
+  <script>
+    function ping() {
+      document.getElementById("ping").textContent =
+        "JS жив: " + new Date().toLocaleTimeString("ru-RU");
+    }
+  </script>
+</body>
+</html>
